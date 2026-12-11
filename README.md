@@ -20,10 +20,19 @@ This approach helps identify related requirements, risks, mitigations, and safet
 
 ## Features 
 1. Importing hazard logs and project requirements
-2. Generating embedding values
-3. Comparing through co-sine similarity
-4. Ranking and Scoring the matches
+2. Searching schematically with sentence embeddings and cosine similarity
+3. Ranking results with BM25 and Reciprocal Rank Fusion (RRF)
+4. Entering workbook paths directly or passing them as command-line options
 5. Export results for stakeholder review 
+
+## Running the tool
+Run `python comparison.py`. If workbook paths are omitted, the program prompts
+for the hazard log and requirements Excel files. You can also pass paths as
+arguments:
+
+```shell
+python comparison.py --hazard-log "C:\path\to\hazardlog.xlsx" --requirements "C:\path\to\requirements.xlsx"
+```
 
 ## Technology Stack
 - Python
